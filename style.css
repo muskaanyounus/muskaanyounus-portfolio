@@ -1,0 +1,449 @@
+/* Container uses flex layout */
+.container {
+  display: block;
+  height: 100vh;
+  width: 100vw;
+  background: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding-top: 50px;
+}
+
+/* Sidebar fixed width and full height */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 300px;
+  background-color: #946E6D;
+  color: #d6b29a;
+  font-weight: 600;
+  font-size: 16px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 15px;
+  box-sizing: border-box;
+  z-index: 1000;
+ 
+}
+
+/* Profile picture styling */
+.profile-pic-wrapper {
+  width: 200px;
+  height: 225px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #d6b29a;
+  box-sizing: border-box;
+  margin-top: 130px;
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Menu styles */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  margin-top: 70px;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu a {
+  color: #d6b29a;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.menu a.active,
+.menu a:hover {
+  color: white;
+}
+
+/* Main content container */
+.content {
+  margin-left: 300px; /* Leave space for sidebar */
+  height: 100vh;
+  overflow-y: auto;
+  padding: 120px 50px 100px;
+  box-sizing: border-box;
+  color: #374151;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Headings */
+.content h1 strong {
+  color: #222222;
+}
+
+.content h1 span {
+  color: #b85731;
+}
+
+/* Contact info */
+.contact-info {
+  font-family: monospace;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  margin: 15px 0 40px;
+}
+
+.contact-info a {
+  color: #b85731;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* About text */
+.about-text {
+  max-width: 1000px;
+  line-height: 1.6;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+/* Social icons container */
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+/* Icon styles */
+.icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color: #454c54;
+  border-radius: 50%;
+  color: white;
+  text-align: center;
+  line-height: 40px;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+/* Experience section */
+.experience {
+  max-width: 1000px;
+  width: 100%;
+  margin-top: 120px;
+  padding-bottom: 50px;
+  opacity: 1; /* No fade, always visible */
+  transform: none;
+  transition: none;
+  padding-top: 100px;
+}
+
+/* Job blocks */
+.job {
+  margin-bottom: 40px;
+}
+
+.job h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #b85731;
+}
+
+.job .date {
+
+ font-size: 14px;
+  color: #b85731;
+  font-weight: 500;
+  float: right;
+}
+
+.job h4 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #222;
+}
+
+.job p {
+  line-height: 1.5;
+  color: #444;
+}
+/* Education section */
+.education {
+   max-width: 1000px;
+  width: 100%;
+  margin-top: 90px;
+  padding-bottom: 50px;
+  opacity: 1; /* No fade, always visible */
+  transform: none;
+  transition: none;
+  padding-top: 100px;
+}
+
+.education h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  
+}
+
+.edu-entry {
+  margin-bottom: 40px;
+}
+
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #b85731;
+}
+
+.edu-entry h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.edu-entry h4 {
+  font-size: 16px;
+  color: #6b7280;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.edu-entry p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0;
+}
+
+.edu-entry .date {
+  font-size: 14px;
+  color: #b85731;
+  font-weight: 500;
+}
+
+/* Skills Section */
+.skills {
+  max-width: 1000px;
+  width: 100%;
+  margin-top: 90px;
+  padding-bottom: 50px;
+  opacity: 1; /* No fade, always visible */
+  transform: none;
+  transition: none;
+  padding-top: 100px;
+}
+
+.skills h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.skills-category {
+  margin-bottom: 40px;
+}
+
+.skills-category h3 {
+  font-size: 23px;
+ 
+  font-weight: 600;
+ 
+  color: #b85731;
+  margin-bottom: 20px;
+}
+
+.skills-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 40px;
+  color: #6b7280;
+}
+
+.workflow-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+.workflow-list li::before {
+  content: '✓';
+  color: #4b5563;
+  margin-right: 10px;
+}
+/* Interests Section */
+.interests {
+ max-width: 1000px;
+  width: 100%;
+  margin-top: 90px;
+  padding-bottom: 50px;
+  opacity: 1; /* No fade, always visible */
+  transform: none;
+  transition: none;
+  padding-top: 100px;
+}
+
+.interests h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.interests p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #6b7280;
+}
+
+.awards {
+  max-width: 1000px;
+  width: 100%;
+  margin-top: 90px;
+  padding-bottom: 50px;
+  opacity: 1; /* No fade, always visible */
+  transform: none;
+  transition: none;
+  padding-top: 100px;
+}
+
+.awards h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.awards ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.awards li {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+  color: #4b5563;
+}
+.interests,
+.experience,
+.education,
+.skills,
+.awards {
+  scroll-margin-top: 100px; /* adjust to match your fixed header height */
+}
+
+/* Responsive Adjustments */
+
+@media screen and (max-width: 480px) {
+  /* Header instead of sidebar */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 180px;
+    width: 100%;
+    background-color: #946E6D;
+    padding: 10px 15px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    z-index: 1000;
+  }
+
+  .profile-pic-wrapper {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #d6b29a;
+    flex-shrink: 0;
+    margin: 0; /* remove top margin */
+  }
+
+  .profile-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 55px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-grow: 1;
+    justify-content: center; /* center horizontally */
+  align-items: center; 
+
+  }
+
+  .menu li {
+    margin: 0;
+  }
+
+  .menu a {
+    font-size: 12px;
+    color: #d6b29a;
+    text-decoration: none;
+  }
+
+  .menu a.active,
+  .menu a:hover {
+    color: white;
+  }
+
+  .content {
+    margin-left: 0;
+    padding: 120px 20px 30px; /* push content below header */
+    height: auto;
+    overflow: visible;
+    background-color: white;
+  }
+}
+@media screen and (max-width: 768px) {
+  /* Make the container block so date goes below */
+  .job .edu-header,
+  .job-header {
+    display: block !important;  /* block makes items stack vertically */
+  }
+
+  /* Date styling */
+  .date {
+    float: none !important;
+    margin-top: 4px !important;
+    font-size: 16px !important;  /* smaller font looks better on mobile */
+    white-space: normal !important;
+    display: block !important;   /* ensures date is on new line */
+  }
+}
+
